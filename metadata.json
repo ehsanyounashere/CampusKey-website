@@ -1,0 +1,6 @@
+{
+  "name": "CampusKey Overseas",
+  "description": "Premium study abroad consultancy guiding students to top universities in the UK, USA, Australia, and Europe with 98.4% visa success rate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
