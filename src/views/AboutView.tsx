@@ -1,4 +1,5 @@
 import React from 'react';
+import aboutCounselingTeamImg from '../assets/images/about_counseling_team_1792388467855.jpg';
 import { 
   ShieldCheck, 
   Target, 
@@ -71,7 +72,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenBooking }) => {
           <div className="lg:col-span-6">
             <div className="relative rounded-2xl overflow-hidden border border-[var(--border-strong)] shadow-2xl bg-[var(--bg-surface)]">
               <img
-                src="/src/assets/images/about_counseling_team_1792388467855.jpg"
+                src={aboutCounselingTeamImg}
                 alt="Friendly professional educational consultant guiding student and family in modern office"
                 referrerPolicy="no-referrer"
                 className="w-full h-auto object-cover aspect-[16/9]"

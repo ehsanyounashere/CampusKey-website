@@ -1,4 +1,8 @@
 import { DestinationData } from '../types';
+import destinationUkImg from '../assets/images/destination_uk_london_1792388466762.jpg';
+import destinationUsaImg from '../assets/images/destination_usa_quad_1792388467823.jpg';
+import destinationAustraliaImg from '../assets/images/destination_australia_sydney_1792388467865.jpg';
+import destinationEuropeImg from '../assets/images/destination_europe_library_1792388468092.jpg';
 
 export const DESTINATIONS_DATA: Record<string, DestinationData> = {
   uk: {
@@ -8,7 +12,7 @@ export const DESTINATIONS_DATA: Record<string, DestinationData> = {
     flag: '🇬🇧',
     tagline: 'Fast-track 1-Year Master’s & Global Russell Group Prestige',
     overview: 'Fast-track 1-Year Master’s degrees and top Russell Group universities with an internationally recognized curriculum.',
-    image: '/src/assets/images/destination_uk_london_1792388466762.jpg',
+    image: destinationUkImg,
     keyIntakes: ['September (Major)', 'January (Secondary)'],
     postStudyWorkVisa: 'Graduate Route (PSW Visa)',
     pswDuration: '2 Years (3 Years for PhD graduates)',
@@ -44,7 +48,7 @@ export const DESTINATIONS_DATA: Record<string, DestinationData> = {
     flag: '🇺🇸',
     tagline: 'World-Class Research Facilities & 3-Year STEM OPT Extensions',
     overview: 'World-class research facilities, global exposure, extensive campus assistantships, and high-impact STEM extension opportunities.',
-    image: '/src/assets/images/destination_usa_quad_1792388467823.jpg',
+    image: destinationUsaImg,
     keyIntakes: ['Fall (August / September)', 'Spring (January)'],
     postStudyWorkVisa: 'Optional Practical Training (OPT)',
     pswDuration: '1 Year standard (up to 3 Years for STEM programs)',
@@ -81,7 +85,7 @@ export const DESTINATIONS_DATA: Record<string, DestinationData> = {
     flag: '🇦🇺',
     tagline: 'High Quality of Life, Generous Work Rights & PR Pathways',
     overview: 'High quality of life, excellent student work rights, regional migration incentives, and clear career pathways.',
-    image: '/src/assets/images/destination_australia_sydney_1792388467865.jpg',
+    image: destinationAustraliaImg,
     keyIntakes: ['February / March (Semester 1)', 'July / August (Semester 2)'],
     postStudyWorkVisa: 'Subclass 485 Temporary Graduate Visa',
     pswDuration: '2 to 4 Years depending on qualification and regional campus choice',
@@ -118,7 +122,7 @@ export const DESTINATIONS_DATA: Record<string, DestinationData> = {
     flag: '🇪🇺',
     tagline: 'Tuition-Free Public Education & Multi-Country Schengen Access',
     overview: 'Tuition-free or low-cost education in world-renowned public universities with multi-country Schengen mobility and robust industrial career hubs.',
-    image: '/src/assets/images/destination_europe_library_1792388468092.jpg',
+    image: destinationEuropeImg,
     keyIntakes: ['Winter Semester (September / October)', 'Summer Semester (March / April)'],
     postStudyWorkVisa: '18-Month Job Seeker Visa (Germany) / 2-Year Stamp 1G (Ireland)',
     pswDuration: '18 Months in Germany, 2 Years in Ireland for Master’s graduates',

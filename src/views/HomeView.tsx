@@ -4,6 +4,7 @@ import { DESTINATIONS_DATA } from '../data/destinationsData';
 import { TESTIMONIALS } from '../data/testimonialsData';
 import { EligibilityQuiz } from '../components/EligibilityQuiz';
 import { CostCalculator } from '../components/CostCalculator';
+import heroStudentsCampusImg from '../assets/images/hero_students_campus_1792388465853.jpg';
 import { 
   CheckCircle2, 
   ArrowRight, 
@@ -113,7 +114,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectTab, onOpenBooking }
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden border border-[var(--border-strong)] shadow-2xl bg-[#21064B] group">
                 <img
-                  src="/src/assets/images/hero_students_campus_1792388465853.jpg"
+                  src={heroStudentsCampusImg}
                   alt="International students walking on a sunny classic European university campus"
                   referrerPolicy="no-referrer"
                   className="w-full h-auto object-cover aspect-[16/9] lg:aspect-[4/3] group-hover:scale-102 transition-transform duration-500"
