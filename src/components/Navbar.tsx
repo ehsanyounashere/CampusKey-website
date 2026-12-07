@@ -37,13 +37,20 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span className="text-[#F89D12]">🎓</span>
             <span>Admissions Open for 2026/2027 Intakes! Top Universities in UK, USA, AU & Europe</span>
           </div>
-          <div className="flex items-center gap-4 text-xs font-semibold">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs font-semibold">
             <a
               href="tel:+923034344451"
               className="flex items-center gap-1.5 text-[#FFF6E8]/90 hover:text-white transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-[#F89D12]" />
-              <span>+92 303 4344451</span>
+              <span>0303 4344451</span>
+            </a>
+            <span className="text-[#FFF6E8]/30">|</span>
+            <a
+              href="tel:+923024217127"
+              className="flex items-center gap-1.5 text-[#FFF6E8]/90 hover:text-white transition-colors"
+            >
+              <span>0302 4217127</span>
             </a>
             <span className="text-[#FFF6E8]/30 hidden sm:inline">|</span>
             <a

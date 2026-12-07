@@ -78,7 +78,7 @@ export const EligibilityQuiz: React.FC = () => {
     `Please send me the full University Shortlist & Scholarship Roadmap for my profile!`;
 
   const whatsappQuizUrl = `https://wa.me/923034344451?text=${encodeURIComponent(quizSummaryText)}`;
-  const emailQuizUrl = `mailto:azib@ckoverseas.com?subject=${encodeURIComponent(`Eligibility Quiz Report - ${name || 'Student'} (${currentDestData.name})`)}&body=${encodeURIComponent(quizSummaryText)}`;
+  const emailQuizUrl = `mailto:info@ckoverseas.com?subject=${encodeURIComponent(`Eligibility Quiz Report - ${name || 'Student'} (${currentDestData.name})`)}&body=${encodeURIComponent(quizSummaryText)}`;
 
   const resetQuiz = () => {
     setStep(1);

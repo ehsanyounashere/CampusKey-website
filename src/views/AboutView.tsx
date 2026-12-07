@@ -51,7 +51,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenBooking }) => {
                 Founded with a vision to bridge the gap between ambitious students and world-class educational institutions, CampusKey Overseas has grown into a leading study abroad agency. "CampusKey" represents unlocking the door to your dream career abroad.
               </p>
               <p className="text-[var(--text-muted)] text-sm">
-                With our corporate office in Lahore (Main Boulevard, Gulberg III), our team has successfully navigated more than 1,500 students into prestigious universities across the United Kingdom, United States, Australia, and European Schengen countries.
+                With our corporate office in Lahore (House No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2), our team has successfully navigated more than 1,500 students into prestigious universities across the United Kingdom, United States, Australia, and European Schengen countries.
               </p>
             </div>
 

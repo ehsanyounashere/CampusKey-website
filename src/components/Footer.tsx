@@ -101,20 +101,32 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab, onOpenBooking }) =>
                 <MapPin className="w-4 h-4 text-[#E3610B] shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-[#FFF6E8]">Lahore Head Office:</span>
-                  <p className="text-[#FFF6E8]/65">Main Boulevard, Gulberg III, Lahore</p>
+                  <p className="text-[#FFF6E8]/65">
+                    House No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2, Lahore
+                  </p>
                 </div>
               </div>
-              <div className="flex items-center gap-2 pt-1">
-                <Phone className="w-3.5 h-3.5 text-[#F89D12] shrink-0" />
-                <a href="tel:+923034344451" className="text-[#FFF6E8] hover:text-[#F89D12] font-medium">
-                  +92 303 4344451
-                </a>
+              <div className="flex items-start gap-2 pt-1">
+                <Phone className="w-3.5 h-3.5 text-[#F89D12] shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1">
+                  <a href="tel:+923034344451" className="text-[#FFF6E8] hover:text-[#F89D12] font-medium">
+                    +92 303 4344451
+                  </a>
+                  <a href="tel:+923024217127" className="text-[#FFF6E8] hover:text-[#F89D12] font-medium">
+                    +92 302 4217127
+                  </a>
+                </div>
               </div>
-              <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-[#F89D12] shrink-0" />
-                <a href="mailto:azib@ckoverseas.com" className="text-[#FFF6E8]/85 hover:text-white">
-                  azib@ckoverseas.com
-                </a>
+              <div className="flex items-start gap-2">
+                <Mail className="w-3.5 h-3.5 text-[#F89D12] shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1">
+                  <a href="mailto:info@ckoverseas.com" className="text-[#FFF6E8]/90 hover:text-white font-medium">
+                    info@ckoverseas.com
+                  </a>
+                  <a href="mailto:azib@ckoverseas.com" className="text-[#FFF6E8]/75 hover:text-white">
+                    azib@ckoverseas.com
+                  </a>
+                </div>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="w-3.5 h-3.5 text-[#FFF6E8]/50 shrink-0" />
