@@ -102,7 +102,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab, onOpenBooking }) =>
                 <div>
                   <span className="font-semibold text-[#FFF6E8]">Lahore Head Office:</span>
                   <p className="text-[#FFF6E8]/65">
-                    House No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2, Lahore
+                    Office No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2, Lahore
                   </p>
                 </div>
               </div>

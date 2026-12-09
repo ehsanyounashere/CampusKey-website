@@ -277,7 +277,7 @@ export const ContactView: React.FC = () => {
               <div className="space-y-2.5 text-xs text-[var(--text-secondary)]">
                 <div className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 text-[var(--text-muted)] shrink-0 mt-0.5" />
-                  <span>House No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2, Lahore, Punjab, Pakistan</span>
+                  <span>Office No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2, Lahore, Punjab, Pakistan</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 text-[var(--text-muted)] shrink-0 mt-0.5" />
