@@ -438,7 +438,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectTab, onOpenBooking }
               Book Free Counseling Now
             </button>
             <a
-              href="https://wa.me/923034344451?text=Hello%20CampusKey%20Overseas!%20I%20want%20to%20apply%20for%20the%20upcoming%20intake."
+              href="https://wa.me/923024217127?text=Hello%20CampusKey%20Overseas!%20I%20want%20to%20apply%20for%20the%20upcoming%20intake."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition-all whitespace-nowrap text-center shadow-md"

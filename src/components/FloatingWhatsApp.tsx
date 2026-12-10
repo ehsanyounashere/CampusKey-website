@@ -4,7 +4,7 @@ import { MessageCircle, X } from 'lucide-react';
 export const FloatingWhatsApp: React.FC = () => {
   const [tooltipDismissed, setTooltipDismissed] = useState(false);
 
-  const whatsappUrl = "https://wa.me/923034344451?text=Hello%20CampusKey%20Overseas!%20I%20would%20like%20to%20get%20free%20counseling%20for%20studying%20abroad.";
+  const whatsappUrl = "https://wa.me/923024217127?text=Hello%20CampusKey%20Overseas!%20I%20would%20like%20to%20get%20free%20counseling%20for%20studying%20abroad.";
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex items-end flex-col gap-2 pointer-events-auto">

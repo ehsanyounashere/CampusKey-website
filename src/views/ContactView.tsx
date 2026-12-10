@@ -46,7 +46,7 @@ export const ContactView: React.FC = () => {
     `Preferred Office: ${formData.officeBranch}\n` +
     (formData.message ? `Query: ${formData.message}` : '');
 
-  const whatsappInquiryUrl = `https://wa.me/923034344451?text=${encodeURIComponent(inquiryBody)}`;
+  const whatsappInquiryUrl = `https://wa.me/923024217127?text=${encodeURIComponent(inquiryBody)}`;
   const emailInquiryUrl = `mailto:info@ckoverseas.com?subject=${encodeURIComponent(`New Counseling Inquiry - ${formData.fullName} (${formData.destination})`)}&body=${encodeURIComponent(inquiryBody)}`;
 
   const faqs = [
@@ -106,7 +106,7 @@ export const ContactView: React.FC = () => {
                 </div>
                 <h4 className="text-xl font-bold text-[var(--text-primary)]">Inquiry Received Successfully!</h4>
                 <p className="text-sm text-[var(--text-secondary)] leading-relaxed max-w-md mx-auto">
-                  Thank you, <span className="text-[var(--text-accent)] font-semibold">{formData.fullName}</span>. Send your inquiry directly to our advisor via WhatsApp (<span className="text-[var(--text-primary)] font-medium">0303-4344451 / 0302-4217127</span>) or Email (<span className="text-[var(--text-primary)] font-medium">info@ckoverseas.com</span>) for an instant response.
+                  Thank you, <span className="text-[var(--text-accent)] font-semibold">{formData.fullName}</span>. Send your inquiry directly to our advisor via WhatsApp (<span className="text-[var(--text-primary)] font-medium">0302-4217127</span>) or Email (<span className="text-[var(--text-primary)] font-medium">info@ckoverseas.com</span>) for an instant response.
                 </p>
                 <div className="pt-2 flex flex-col sm:flex-row flex-wrap gap-3 justify-center">
                   <a
@@ -173,7 +173,7 @@ export const ContactView: React.FC = () => {
                     <input
                       type="tel"
                       required
-                      placeholder="+92 303 4344451"
+                      placeholder="+92 302 4217127"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="w-full bg-[var(--bg-input)] border border-[var(--border-subtle)] rounded-xl px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[#E3610B] transition-colors"
@@ -250,7 +250,7 @@ export const ContactView: React.FC = () => {
                     <Send className="w-4 h-4" />
                   </button>
                   <p className="text-[11px] text-center text-[var(--text-muted)] mt-2">
-                    🔒 Direct Counseling: 0303-4344451 · 0302-4217127 · info@ckoverseas.com
+                    🔒 Direct Counseling: 0302-4217127 · info@ckoverseas.com
                   </p>
                 </div>
               </form>
@@ -279,17 +279,11 @@ export const ContactView: React.FC = () => {
                   <MapPin className="w-4 h-4 text-[var(--text-muted)] shrink-0 mt-0.5" />
                   <span>Office No. 114/248, Near Sher Pao Bridge, Ghous-ul-Azam Colony, Gulberg 2, Lahore, Punjab, Pakistan</span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <Phone className="w-4 h-4 text-[var(--text-muted)] shrink-0 mt-0.5" />
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                    <a href="tel:+923034344451" className="hover:text-[var(--text-accent)] transition-colors font-semibold text-[var(--text-primary)]">
-                      0303-4344451
-                    </a>
-                    <span className="text-[var(--text-muted)]">·</span>
-                    <a href="tel:+923024217127" className="hover:text-[var(--text-accent)] transition-colors font-semibold text-[var(--text-primary)]">
-                      0302-4217127
-                    </a>
-                  </div>
+                <div className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
+                  <a href="tel:+923024217127" className="hover:text-[var(--text-accent)] transition-colors font-semibold text-[var(--text-primary)]">
+                    0302-4217127
+                  </a>
                 </div>
               </div>
             </div>
@@ -297,39 +291,25 @@ export const ContactView: React.FC = () => {
             {/* General Inquiries Card */}
             <div className="bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-2xl p-6 space-y-3 text-xs text-[var(--text-secondary)] shadow-sm">
               <h4 className="font-bold text-sm text-[var(--text-primary)]">Direct Communication</h4>
-              <div className="flex items-start gap-2">
-                <Mail className="w-4 h-4 text-[var(--text-accent)] shrink-0 mt-0.5" />
-                <div className="flex flex-col gap-1">
-                  <a href="mailto:info@ckoverseas.com" className="hover:text-[var(--text-primary)] text-[var(--text-primary)] font-semibold">
-                    info@ckoverseas.com
-                  </a>
-                  <a href="mailto:azib@ckoverseas.com" className="hover:text-[var(--text-primary)] text-[var(--text-secondary)] font-medium">
-                    azib@ckoverseas.com
-                  </a>
-                </div>
+              <div className="flex items-center gap-2">
+                <Mail className="w-4 h-4 text-[var(--text-accent)] shrink-0" />
+                <a href="mailto:info@ckoverseas.com" className="hover:text-[var(--text-primary)] text-[var(--text-primary)] font-semibold">
+                  info@ckoverseas.com
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-[var(--text-accent)] shrink-0" />
                 <span>Hours: Monday to Saturday, 10:00 AM – 6:30 PM (PKT)</span>
               </div>
-              <div className="pt-2 flex flex-col gap-2">
+              <div className="pt-2">
                 <a
-                  href="https://wa.me/923034344451?text=Hello%20CampusKey!%20I%20want%20to%20visit%20your%20office%20for%20a%20consultation."
+                  href="https://wa.me/923024217127?text=Hello%20CampusKey!%20I%20want%20to%20visit%20your%20office%20for%20a%20consultation."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white font-semibold py-2.5 rounded-xl transition-colors"
                 >
                   <MessageCircle className="w-4 h-4 fill-white" />
-                  <span>WhatsApp Line 1 (0303-4344451)</span>
-                </a>
-                <a
-                  href="https://wa.me/923024217127?text=Hello%20CampusKey!%20I%20want%20to%20visit%20your%20office%20for%20a%20consultation."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 border border-[#25D366]/40 hover:bg-[#25D366]/10 text-[var(--text-emerald)] font-semibold py-2.5 rounded-xl transition-colors"
-                >
-                  <MessageCircle className="w-4 h-4" />
-                  <span>WhatsApp Line 2 (0302-4217127)</span>
+                  <span>Chat on WhatsApp (0302-4217127)</span>
                 </a>
               </div>
             </div>

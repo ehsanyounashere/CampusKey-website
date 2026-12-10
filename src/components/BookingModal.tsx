@@ -47,7 +47,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, def
     `Preferred Slot: ${formData.preferredDate || 'Earliest available'} at ${formData.preferredTime}\n` +
     (formData.message ? `Query: ${formData.message}` : '');
 
-  const whatsappBookingUrl = `https://wa.me/923034344451?text=${encodeURIComponent(bookingSummary)}`;
+  const whatsappBookingUrl = `https://wa.me/923024217127?text=${encodeURIComponent(bookingSummary)}`;
   const emailBookingUrl = `mailto:info@ckoverseas.com?subject=${encodeURIComponent(`Counseling Booking - ${formData.fullName} (${formData.destination.toUpperCase()})`)}&body=${encodeURIComponent(bookingSummary)}`;
 
   return (
@@ -83,7 +83,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, def
             </div>
             <h4 className="text-2xl font-bold text-[var(--text-primary)]">Counseling Session Reserved!</h4>
             <p className="text-[var(--text-secondary)] text-sm max-w-md mx-auto leading-relaxed">
-              Thank you, <span className="text-[var(--text-accent)] font-semibold">{formData.fullName}</span>. Send your booking details directly via WhatsApp (<span className="text-[var(--text-primary)] font-medium">0303-4344451 / 0302-4217127</span>) or Email (<span className="text-[var(--text-primary)] font-medium">info@ckoverseas.com</span>) to fast-track your slot.
+              Thank you, <span className="text-[var(--text-accent)] font-semibold">{formData.fullName}</span>. Send your booking details directly via WhatsApp (<span className="text-[var(--text-primary)] font-medium">0302-4217127</span>) or Email (<span className="text-[var(--text-primary)] font-medium">info@ckoverseas.com</span>) to fast-track your slot.
             </p>
 
             <div className="bg-[var(--bg-input)] border border-[var(--border-subtle)] rounded-xl p-4 text-xs text-left max-w-md mx-auto space-y-2 text-[var(--text-secondary)]">
@@ -163,7 +163,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, def
                   <input
                     type="tel"
                     required
-                    placeholder="+92 303 4344451"
+                    placeholder="+92 302 4217127"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     className="w-full bg-[var(--bg-input)] border border-[var(--border-subtle)] rounded-xl pl-10 pr-3 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[#E3610B] transition-colors"
@@ -308,7 +308,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, def
                 Confirm Free Counseling Session
               </button>
               <p className="text-[11px] text-center text-[var(--text-muted)] mt-2">
-                Direct Line: 0303-4344451 · 0302-4217127 · info@ckoverseas.com
+                Direct Line: 0302-4217127 · info@ckoverseas.com
               </p>
             </div>
           </form>

@@ -37,24 +37,17 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span className="text-[#F89D12]">🎓</span>
             <span>Admissions Open for 2026/2027 Intakes! Top Universities in UK, USA, AU & Europe</span>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs font-semibold">
-            <a
-              href="tel:+923034344451"
-              className="flex items-center gap-1.5 text-[#FFF6E8]/90 hover:text-white transition-colors"
-            >
-              <Phone className="w-3.5 h-3.5 text-[#F89D12]" />
-              <span>0303 4344451</span>
-            </a>
-            <span className="text-[#FFF6E8]/30">|</span>
+          <div className="flex items-center gap-4 text-xs font-semibold">
             <a
               href="tel:+923024217127"
               className="flex items-center gap-1.5 text-[#FFF6E8]/90 hover:text-white transition-colors"
             >
+              <Phone className="w-3.5 h-3.5 text-[#F89D12]" />
               <span>0302 4217127</span>
             </a>
             <span className="text-[#FFF6E8]/30 hidden sm:inline">|</span>
             <a
-              href="https://wa.me/923034344451?text=Hello%20CampusKey%20Overseas!%20I%20want%20to%20inquire%20about%20admissions."
+              href="https://wa.me/923024217127?text=Hello%20CampusKey%20Overseas!%20I%20want%20to%20inquire%20about%20admissions."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-[#F89D12] hover:text-[#FFF6E8] transition-colors"

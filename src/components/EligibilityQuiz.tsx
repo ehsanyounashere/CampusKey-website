@@ -77,7 +77,7 @@ export const EligibilityQuiz: React.FC = () => {
     `Target Intake: ${intake}\n\n` +
     `Please send me the full University Shortlist & Scholarship Roadmap for my profile!`;
 
-  const whatsappQuizUrl = `https://wa.me/923034344451?text=${encodeURIComponent(quizSummaryText)}`;
+  const whatsappQuizUrl = `https://wa.me/923024217127?text=${encodeURIComponent(quizSummaryText)}`;
   const emailQuizUrl = `mailto:info@ckoverseas.com?subject=${encodeURIComponent(`Eligibility Quiz Report - ${name || 'Student'} (${currentDestData.name})`)}&body=${encodeURIComponent(quizSummaryText)}`;
 
   const resetQuiz = () => {
@@ -322,7 +322,7 @@ export const EligibilityQuiz: React.FC = () => {
               <input
                 type="tel"
                 required
-                placeholder="+92 303 4344451"
+                placeholder="+92 302 4217127"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 className="w-full bg-[var(--bg-input)] border border-[var(--border-subtle)] rounded-xl px-3 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[#E3610B]"

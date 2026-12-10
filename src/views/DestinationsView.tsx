@@ -152,7 +152,7 @@ export const DestinationsView: React.FC<DestinationsViewProps> = ({ initialDesti
                     <ArrowRight className="w-3.5 h-3.5" />
                   </button>
                   <a
-                    href={`https://wa.me/923034344451?text=Hello%20CampusKey!%20I%20want%20to%20know%20more%20about%20studying%20in%20${dest.name}.`}
+                    href={`https://wa.me/923024217127?text=Hello%20CampusKey!%20I%20want%20to%20know%20more%20about%20studying%20in%20${dest.name}.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-[var(--bg-subtle)] hover:bg-[var(--bg-subtle-hover)] border border-[var(--border-subtle)] text-[var(--text-primary)] font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-colors"
